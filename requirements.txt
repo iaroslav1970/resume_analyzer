@@ -1,0 +1,12 @@
+tkinter
+pytesseract
+Pillow
+pdf2image
+openai
+rouge-score
+sacrebleu
+pandas
+matplotlib
+seaborn
+scipy
+reportlab
